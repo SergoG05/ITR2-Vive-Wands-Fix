@@ -1,2 +1,3 @@
 # ITR2-Vive-Wands-Fix
-Unofficial HTC Vive Wands controller fix for Into the Radius 2, with a Windows editor for remapping and presets.
+ITR2 Vive Wands Fix — неофициальный фикс и редактор управления для HTC Vive Wands в Into the Radius 2
+ITR2 Vive Wands Fix is an unofficial controller fix and binding editor for HTC Vive Wands in Into the Radius 2
